@@ -6,7 +6,7 @@ if len(sys.argv) == 3:
   print("user provided input values:")
 else:
   script_name = sys.argv[0]
-  name:"shukla"
+  name="shukla"
   rollno="072"
   print("no input given - using default values:")
 
